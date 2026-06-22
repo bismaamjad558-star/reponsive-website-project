@@ -1,0 +1,331 @@
+*{
+    margin: 0Px;
+    padding: 0Px;
+    box-sizing: border-box;
+}
+#parentt div{
+             height: 6px;
+             width: 40px;
+             background-color: black;
+             margin: 6px;
+             display: none;
+        }
+#navbar{
+      height: 60px;
+      display: flex;
+      align-items: center;
+      position: relative;
+}
+.child1{
+    margin: 10px 34px;
+}
+#navbar ul{
+       display: flex;
+}
+#navbar ul li{
+         list-style: none;
+         font-size: 1.3rem;
+}
+#navbar ul li a{
+           color: white;
+           padding: 3px 22px;
+           border-radius: 20px;
+           text-decoration: none;
+}
+#navbar::before{
+            content: "";
+            background-color: black;
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            opacity: 0.4;
+            z-index: -1;
+}
+#navbar ul li a:hover{
+                   color: black;
+                   background-color: white;
+}
+#home{
+      display: flex;
+      flex-direction: column;
+      height: 578px;
+      padding: 3px 200px;
+      justify-content: center;
+      align-items: center;
+}
+#home::before{
+            content: "";
+            background-image: url(./food.pic.jpeg);
+            background-size: cover;
+            height: 650px;
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            background-position: center;
+            z-index: -1;
+            opacity: 0.89;
+}
+.heading{
+        font-size: 3.8rem;
+        padding: 12px;
+        color: white;
+         text-align: center;
+}
+#home p{
+        color: white;
+        text-align: center;
+        font-size: 1.5rem;
+}
+.btn{
+    padding: 6px 20px;
+    border: 2px solid white;
+    background-color: brown;
+    color: white;
+    margin: 17px;
+    border-radius: 1.5rem;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.parentdiv{
+      margin: 34px;
+      display: flex;
+}
+#service .box{
+       border: 2px solid black;
+       padding: 34px;
+       margin: 3px 6px;
+       border-radius: 20px;
+       background-color: rgb(241, 229, 229);
+
+}
+#service .box img{
+      height: 160px;
+      margin: auto;
+      display: block;
+}
+.our{
+      font-size: 3rem;
+      text-align: center;
+}
+#service{
+       margin: 20px;
+}
+#back{
+      position: relative;
+      height: 350px;
+      display: flex;
+       align-items: center;
+      justify-content: center; 
+}
+#back::before{
+       content: "";
+       background-image: url(./background\ pic.jpeg);
+       background-size: cover;
+       height: 350px;
+       width: 100%;
+       position: absolute;
+       z-index: -1;
+       opacity: 0.4;
+}
+.parent{
+        display: flex;
+         gap: 40px;
+       
+}
+#back .parent img{
+      height: 200px;
+      width: 200px; 
+}
+
+#contact{
+      position: relative;
+      margin-top: 20px;
+}
+#contact::before{
+            content: "";
+           background-image: url(background\ pic.jpeg);
+           background-size: cover;
+           background-position: center;
+           height: 100%;
+           width: 100%;
+           position: absolute;
+           z-index: -1;
+           opacity: 0.8;
+         display: flex;
+         justify-content: center;
+}
+#contact input,
+#formparent textarea{
+               width: 100%;
+               font-size: 1.1rem;
+               padding: 0.5rem;
+               border-radius: 9px;
+
+}
+#formparent{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding-bottom: 30px;
+}
+#formparent label{
+               font-size: 20px;
+}
+footer{
+        background-color: black;
+        color: white;
+        padding: 10px 20px;
+}
+@media only screen and (max-width:1005px) 
+ {
+          .parentdiv{
+              flex-direction: column;
+          }
+          #back .parent img{
+            height: 120px;
+            width: 120px;
+          }
+      
+
+}
+@media only screen and (max-width:619px) {
+ #back .parent img{
+            height: 100px;
+            width: 100px;
+          }
+          #service .box img{
+                height: 120px;
+                width: 120px;
+          }
+
+
+} 
+@media only screen and (max-width:294px) {
+
+          #service .box img{
+                height: 80px;
+                width: 80px;
+          }
+
+
+} 
+@media only screen and (max-width:294px) {
+
+          #service .box img{
+                height: 30px;
+                width: 30px;
+          }
+
+          #service .box h2{
+              font-size: 20px;
+          }
+
+} 
+
+@media only screen and (max-width:247px){
+          #service .box h2{
+              font-size: 8px;
+          }
+}
+@media only screen and (max-width:261px){
+           #service .box p{
+                  font-size: 8px;
+           }
+}
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width:540px) {
+           .parent{
+            flex-wrap: wrap;
+           }
+
+} 
+@media only screen and (max-width:258px) {
+           .parent{
+            flex-wrap: wrap;
+           }
+           #back .parent img{
+            height: 70px;
+            width: 70px;
+          }
+} 
+@media only screen and (max-width:196px) {
+           .parent{
+            flex-wrap: wrap;
+           }
+           #back .parent img{
+            height: 50px;
+            width: 50px;
+          }             
+} 
+@media only screen and (max-width:684px){
+                .heading{
+                    font-size: 2.8rem;
+
+                }
+                #home p{
+                    font-size: 1.4rem ;
+                }
+}
+@media only screen and (max-width:606px){
+                .heading{
+                    font-size: 2rem;
+
+                }
+                #home p{
+                    font-size: 1rem ;
+                }
+}
+@media only screen and (max-width:278px){
+                .heading{
+                    font-size: 1rem;
+
+                }
+                #home p{
+                    font-size: 1rem ;
+                }
+}
+@media only screen and (max-width:270px){
+                .heading{
+                    font-size: 1rem;
+
+                }
+                #home p{
+                    font-size: 1rem ;
+                }
+                .btn{
+                      font-size: 1rem;
+                }
+}
+@media only screen and (max-width:259px){
+                .heading{
+                    font-size: 0.5rem;
+
+                }
+                #home p{
+                    font-size: 0.5rem ;
+                }
+                .btn{
+                      font-size: 0.5rem;
+                }
+}
+ 
+        @media only screen and (max-width:640px){
+               #parentt div{
+                     display: block;
+               }
+              #navbar ul{
+                   display: none;
+              } 
+        }
